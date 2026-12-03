@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>videographers</title>
+    <link rel="icon" href="./370-3706703_video-editing-logo-design-png-download-logo-logo.png">
+    <style>
+        nav{
+            background-color: lightgray;
+            width: 100%;
+        }
+        ul{
+            list-style: none;
+            display: flex;
+            justify-content: center;
+      
+        }
+        a{
+            color: black;
+            text-decoration: none;
+            width: 100%;
+        }
+        button{
+            background-color: aqua;
+        }
+    </style>
+</head>
+<body>
+    
+    <nav>
+        <ul>
+            <a href="http://www.google.com/">HOME</a>
+            <a href="./index.html">ABOUT</a>
+            <a href="#pricing">PRICING</a>
+            <a href="https://www.youtube.com.">VIDEO EDITORS</a>
+            <a href="amazon.in">TOOLS</a>
+            <button>CONTACT</button>
+        </ul>
+    </nav>
+    <img src="./the-best-online-video-editors-for-2026_b3rq.jpg">
+    <div id="pricing">
+
+    </div>
+</body>
+</html>
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
